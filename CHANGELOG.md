@@ -6,6 +6,10 @@ kwx tries to follow [semantic versioning](https://semver.org/), a MAJOR.MINOR.PA
 - MINOR version when we add functionality in a backwards compatible manner
 - PATCH version when we make backwards compatible bug fixes
 
+## kwx v2.0.2
+
+- All production and development dependencies were updated.
+
 ## kwx v2.0.1
 
 - Development of the project was switched to [codeberg.org/andrewtavis/kwx](https://codeberg.org/andrewtavis/kwx).
